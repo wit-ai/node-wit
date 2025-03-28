@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright (c) Meta Platforms, Inc. and its affiliates. All rights reserved.
+# Copyright (c) JohnDaWalka and its affiliates. All rights reserved.
 
 set -ex
 
