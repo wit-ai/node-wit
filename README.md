@@ -165,7 +165,7 @@ See `lib/interactive.js` for another example integration.
 
 The Wit [speech](https://wit.ai/docs/http#post__speech_link) API.
 
-Takes the following paramters:
+Takes the following parameters:
 
 - `contentType` - the Content-Type header
 - `body` - the audio `Readable` stream
@@ -181,7 +181,7 @@ See `lib/interactive.js` for an example.
 
 The Wit [dictation](https://wit.ai/docs/http#post__dictation_link) API.
 
-Takes the following paramters:
+Takes the following parameters:
 
 - `contentType` - the Content-Type header
 - `body` - the audio `Readable` stream
@@ -195,7 +195,7 @@ See `examples/synthesize-speech.js` for an example.
 
 The Wit [synthesize](https://wit.ai/docs/http#post__synthesize_link) API.
 
-Takes the following paramters (click on link above for more details):
+Takes the following parameters (click on link above for more details):
 
 - `q` - The query containting text to synthesize
 - `voice` - The voice name. For voices and styles available, see GET [voices.](https://wit.ai/docs/http#get__voices_link)
